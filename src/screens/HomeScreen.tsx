@@ -16,15 +16,15 @@ export function HomeScreen() {
         style={{ fontWeight: "bold", marginBottom: 12 }}
         variant="displaySmall"
       >
-        Solana Mobile Expo Template
+        Trezoa Mobile Expo Template
       </Text>
       {selectedAccount ? (
         <AccountDetailFeature />
       ) : (
         <>
           <Section
-            title="Solana SDKs"
-            description="Configured with Solana SDKs like Mobile Wallet Adapter and web3.js."
+            title="Trezoa SDKs"
+            description="Configured with Trezoa SDKs like Mobile Wallet Adapter and web3.js."
           />
           <Section
             title="UI Kit and Navigation"
@@ -32,7 +32,7 @@ export function HomeScreen() {
           />
           <Section
             title="Get started!"
-            description="Connect or Sign in with Solana (SIWS) to link your wallet account."
+            description="Connect or Sign in with Trezoa (SIWS) to link your wallet account."
           />
           <SignInFeature />
         </>

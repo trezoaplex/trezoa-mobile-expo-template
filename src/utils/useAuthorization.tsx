@@ -1,5 +1,5 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { PublicKey, PublicKeyInitData } from "@solana/web3.js";
+import { PublicKey, PublicKeyInitData } from "@trezoa/web3.js";
 import {
   Account as AuthorizedAccount,
   AuthorizationResult,
@@ -9,12 +9,12 @@ import {
   DeauthorizeAPI,
   SignInPayloadWithRequiredFields,
   SignInPayload,
-} from "@solana-mobile/mobile-wallet-adapter-protocol";
+} from "@trezoa-mobile/mobile-wallet-adapter-protocol";
 import { toUint8Array } from "js-base64";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useCallback, useMemo } from "react";
 
-const CHAIN = "solana";
+const CHAIN = "trezoa";
 const CLUSTER = "devnet";
 const CHAIN_IDENTIFIER = `${CHAIN}:${CLUSTER}`;
 
@@ -97,7 +97,7 @@ async function persistAuthorization(
 }
 
 export const APP_IDENTITY = {
-  name: "Solana Mobile Expo Template",
+  name: "Trezoa Mobile Expo Template",
   uri: "https://fakedomain.com",
 };
 

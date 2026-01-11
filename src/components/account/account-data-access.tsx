@@ -2,14 +2,14 @@
 
 import {
   Connection,
-  LAMPORTS_PER_SOL,
+  LAMPORTS_PER_TRZ,
   PublicKey,
   SystemProgram,
   TransactionMessage,
   TransactionSignature,
   VersionedTransaction,
-} from "@solana/web3.js";
-import { TOKEN_2022_PROGRAM_ID, TOKEN_PROGRAM_ID } from "@solana/spl-token";
+} from "@trezoa/web3.js";
+import { TOKEN_2022_PROGRAM_ID, TOKEN_PROGRAM_ID } from "@trezoa/tpl-token";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useConnection } from "../../utils/ConnectionProvider";
 import { useMobileWallet } from "../../utils/useMobileWallet";
@@ -73,7 +73,7 @@ export function useTransferSol({ address }: { address: PublicKey }) {
 
   return useMutation({
     mutationKey: [
-      "transfer-sol",
+      "transfer-trz",
       { endpoint: connection.rpcEndpoint, address },
     ],
     mutationFn: async (input: { destination: PublicKey; amount: number }) => {
@@ -137,7 +137,7 @@ export function useRequestAirdrop({ address }: { address: PublicKey }) {
     mutationFn: async (amount: number = 1) => {
       const [latestBlockhash, signature] = await Promise.all([
         connection.getLatestBlockhash(),
-        connection.requestAirdrop(address, amount * LAMPORTS_PER_SOL),
+        connection.requestAirdrop(address, amount * LAMPORTS_PER_TRZ),
       ]);
 
       await connection.confirmTransaction(
@@ -188,7 +188,7 @@ async function createTransaction({
     SystemProgram.transfer({
       fromPubkey: publicKey,
       toPubkey: destination,
-      lamports: amount * LAMPORTS_PER_SOL,
+      lamports: amount * LAMPORTS_PER_TRZ,
     }),
   ];
 

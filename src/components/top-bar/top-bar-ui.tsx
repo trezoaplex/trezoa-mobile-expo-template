@@ -72,7 +72,7 @@ export function TopBarWalletMenu() {
     <Menu
       visible={visible}
       onDismiss={closeMenu}
-      anchor={
+      trezoa={
         <TopBarWalletButton
           selectedAccount={selectedAccount}
           openMenu={openMenu}

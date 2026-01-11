@@ -1,5 +1,5 @@
 {
-  "name": "@solana-mobile/solana-mobile-expo-template",
+  "name": "@trezoa-mobile/trezoa-mobile-expo-tetplate",
   "version": "2.1.0",
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
@@ -16,10 +16,10 @@
     "@react-navigation/bottom-tabs": "^6.5.16",
     "@react-navigation/native": "^6.1.14",
     "@react-navigation/native-stack": "^6.9.22",
-    "@solana-mobile/mobile-wallet-adapter-protocol": "^2.0.1",
-    "@solana-mobile/mobile-wallet-adapter-protocol-web3js": "^2.0.2",
-    "@solana/spl-token": "^0.4.1",
-    "@solana/web3.js": "^1.78.4",
+    "@trezoa-mobile/mobile-wallet-adapter-protocol": "^2.0.1",
+    "@trezoa-mobile/mobile-wallet-adapter-protocol-web3js": "^2.0.2",
+    "@trezoa/tpl-token": "^0.4.1",
+    "@trezoa/web3.js": "^1.78.4",
     "@tanstack/react-query": "^5.24.1",
     "buffer": "^6.0.3",
     "expo": "~50.0.19",

@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "solana-mobile-expo-template",
-    "slug": "solana-mobile-expo-template",
+    "name": "trezoa-mobile-expo-tetplate",
+    "slug": "trezoa-mobile-expo-tetplate",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

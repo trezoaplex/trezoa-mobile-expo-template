@@ -1,5 +1,5 @@
-import { WalletAdapterNetwork } from "@solana/wallet-adapter-base";
-import { clusterApiUrl } from "@solana/web3.js";
+import { WalletAdapterNetwork } from "@trezoa/wallet-adapter-base";
+import { clusterApiUrl } from "@trezoa/web3.js";
 import { createContext, ReactNode, useContext, useMemo, useState } from "react";
 
 export interface Cluster {
@@ -66,7 +66,7 @@ export function ClusterProvider({ children }: { children: ReactNode }) {
       clusters: clusters.sort((a, b) => (a.name > b.name ? 1 : -1)),
       setSelectedCluster: (cluster: Cluster) => setSelectedCluster(cluster),
       getExplorerUrl: (path: string) =>
-        `https://explorer.solana.com/${path}${getClusterUrlParam(
+        `https://explorer.trezoa.com/${path}${getClusterUrlParam(
           selectedCluster
         )}`,
     }),

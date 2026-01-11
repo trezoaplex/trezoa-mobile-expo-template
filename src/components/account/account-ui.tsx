@@ -1,4 +1,4 @@
-import { LAMPORTS_PER_SOL, PublicKey } from "@solana/web3.js";
+import { LAMPORTS_PER_TRZ, PublicKey } from "@trezoa/web3.js";
 import {
   useGetBalance,
   useGetTokenAccountBalance,
@@ -20,7 +20,7 @@ import { ellipsify } from "../../utils/ellipsify";
 import { AppModal } from "../ui/app-modal";
 
 function lamportsToSol(balance: number) {
-  return Math.round((balance / LAMPORTS_PER_SOL) * 100000) / 100000;
+  return Math.round((balance / LAMPORTS_PER_TRZ) * 100000) / 100000;
 }
 
 export function AccountBalance({ address }: { address: PublicKey }) {
@@ -30,7 +30,7 @@ export function AccountBalance({ address }: { address: PublicKey }) {
       <View style={styles.accountBalance}>
         <Text variant="titleMedium">Current Balance</Text>
         <Text variant="displayLarge">
-          {query.data ? lamportsToSol(query.data) : "..."} SOL
+          {query.data ? lamportsToSol(query.data) : "..."} TRZ
         </Text>
       </View>
     </>
@@ -113,7 +113,7 @@ export function AirdropRequestModal({
     >
       <View style={{ padding: 4 }}>
         <Text>
-          Request an airdrop of 1 SOL to your connected wallet account.
+          Request an airdrop of 1 TRZ to your connected wallet account.
         </Text>
       </View>
     </AppModal>
@@ -134,7 +134,7 @@ export function TransferSolModal({
   const [amount, setAmount] = useState("");
   return (
     <AppModal
-      title="Send SOL"
+      title="Send TRZ"
       hide={hide}
       show={show}
       submit={() => {
@@ -150,7 +150,7 @@ export function TransferSolModal({
     >
       <View style={{ padding: 20 }}>
         <TextInput
-          label="Amount (SOL)"
+          label="Amount (TRZ)"
           value={amount}
           onChangeText={setAmount}
           keyboardType="numeric"
